@@ -1,0 +1,16 @@
+{
+  "name": "devtinder_backend",
+  "version": "1.0.0",
+  "description": "tinder for developers",
+  "license": "ISC",
+  "author": "kajal jagtap",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev":"nodemon src/app.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0"
+  }
+}
